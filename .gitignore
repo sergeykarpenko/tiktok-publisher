@@ -1,0 +1,33 @@
+# Local configuration with credentials
+.env
+config.local.py
+config.py
+
+# OAuth tokens
+tokens.json
+
+# Runtime logs
+*.log
+tiktok_app.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
